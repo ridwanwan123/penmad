@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @push('styles')
-    <link rel="stylesheet" href="{{ asset('assets/css/landing.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets/css/landing.css') }}?v={{ filemtime(public_path('assets/css/landing.css')) }}">
     <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
     <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" />
 
@@ -249,7 +249,7 @@
                         <div class="school-header">
                             <!-- LOGO -->
                             <div class="school-logo-wrapper">
-                                <img src="{{ asset('assets/images/logo.png') }}" class="school-logo" alt="logo" />
+                                <img src="{{ asset('assets/images/kemenag.png') }}" class="school-logo" alt="logo" />
                             </div>
 
                             <!-- INFO -->

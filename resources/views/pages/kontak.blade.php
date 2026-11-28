@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @push('styles')
-    <link rel="stylesheet" href="{{ asset('assets/css/kontak.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets/css/kontak.css') }}?v={{ filemtime(public_path('assets/css/kontak.css')) }}">
 @endpush
 
 @section('content')

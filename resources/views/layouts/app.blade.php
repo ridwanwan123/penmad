@@ -19,7 +19,7 @@
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 
     <!-- CSS -->
-    <link rel="stylesheet" href="{{ asset('assets/css/app.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets/css/app.css') }}?v={{ filemtime(public_path('assets/css/app.css')) }}">
 
     @stack('styles')
 </head>
@@ -29,10 +29,6 @@
     <div class="loader-wrapper" id="loader">
         <div class="loader-circle"></div>
     </div>
-
-    <!-- FLOATING GLOW -->
-    <div class="glow glow-1"></div>
-    <div class="glow glow-2"></div>
 
     <!-- NAVBAR -->
     <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top custom-navbar mb-5">
@@ -69,13 +65,6 @@
                         <a class="nav-link {{ request()->is('layanan-digitalisasi') ? 'active-link' : '' }}"
                             href="{{ url('/layanan-digitalisasi') }}">
                             Pusat Aplikasi
-                        </a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link {{ request()->is('jmc-2026') ? 'active-link' : '' }}"
-                            href="{{ url('/jmc-2026') }}">
-                            JMC 2026
                         </a>
                     </li>
 
@@ -135,18 +124,23 @@
 
                     <ul class="footer-list">
                         <li>
-                            <i class="bi bi-app-indicator"></i>
-                            SIJAMAD
+                            <i class="bi bi-wallet2"></i>
+                            Honorarium GTK Non ASN
                         </li>
 
                         <li>
-                            <i class="bi bi-mortarboard-fill"></i>
-                            UMP GTK
+                            <i class="bi bi-journal-text"></i>
+                            ERKAM BOP
                         </li>
 
                         <li>
-                            <i class="bi bi-bar-chart-line-fill"></i>
-                            SIPRESMA
+                            <i class="bi bi-flag-fill"></i>
+                            Jakarta Madrasah Competition
+                        </li>
+
+                        <li>
+                            <i class="bi bi-award-fill"></i>
+                            Jakarta Madrasah Awards
                         </li>
                     </ul>
                 </div>
